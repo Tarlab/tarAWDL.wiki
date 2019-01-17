@@ -4,4 +4,6 @@ Hacking Apple AWDL (Apple Wireless Direct Link) which is used for !AirDrop, !Air
 
 ## Links
  * https://owlink.org/wiki/
+ * https://arxiv.org/pdf/1808.03156.pdf 
+
 
